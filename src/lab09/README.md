@@ -135,7 +135,7 @@ py -m src.lab09.cli_students update --fio "Иванов Иван"
 ## Справка CLI
 
 ```bash
-    py -m src.lab09.cli_students --help
+py -m src.lab09.cli_students --help
 ```
 
 ![H_cli_total](../../images/lab09/H_cli_total.png)
