@@ -121,6 +121,20 @@ py -m src.lab09.cli_students add --fio "Тестов Тест" --birthdate "2007
 
 ![ERR_invalid_date](../../images/lab09/ERR_invalid_date.png)
 
+Вызов:
+```bash
+py -m src.lab09.cli_students add --fio "Тестов Тест" --birthdate "2007.03.15" --group "БИВТ-26-6-1" --gpa 4.0
+```
+
+![ERR_invalid_date_format](../../images/lab09/ERR_invalid_date_format.png)
+
+Вызов:
+```bash
+py -m src.lab09.cli_students add --fio "Тестов Тест" --birthdate "2027-03-15" --group "БИВТ-26-6-1" --gpa 4.0
+```
+
+![ERR_date_in_the_future](../../images/lab09/ERR_date_in_the_future.png)
+
 ### Кейс 3: команда `update` без указания обновляемых полей
 
 Вызов:
