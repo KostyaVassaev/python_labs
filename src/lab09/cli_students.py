@@ -30,7 +30,7 @@ add_parser = subparsers.add_parser("add", help="Добавить нового с
 add_parser.add_argument("--fio", required=True, help="ФИО студента")
 add_parser.add_argument("--birthdate", required=True, help="Дата рождения (YYYY-MM-DD)")
 add_parser.add_argument("--group", required=True, help="Учебная группа")
-add_parser.add_argument("--gpa", required=True, help="Средний балл (0.0 - 5.0)")
+add_parser.add_argument("--gpa", required=True, type=float, help="Средний балл (0.0 - 5.0)")
 
 list_parser = subparsers.add_parser("list", help="Вывести список всех студентов")
 list_parser.add_argument(
@@ -50,7 +50,7 @@ update_parser = subparsers.add_parser("update", help="Обновить данн�
 update_parser.add_argument("--fio", required=True, help="ФИО студента")
 update_parser.add_argument("--birthdate", help="Дата рождения (YYYY-MM-DD)")
 update_parser.add_argument("--group", help="Учебная группа")
-update_parser.add_argument("--gpa", help="Средний балл (0.0 - 5.0)")
+update_parser.add_argument("--gpa", type=float, help="Средний балл (0.0 - 5.0)")
 
 subparsers.add_parser("stats", help="Показать аналитику по студентам")
 
