@@ -172,6 +172,8 @@ def student_from_dict(d: dict) -> dict:
         if field not in d: raise ValueError(f"There is no required field: {field}")
         extracted[field] = d[field]
 
+    if isinstance(extracted[STUDENT_FIELDS[3]], bool):
+        raise TypeError("gpa field cannot be a bool type")
     try: extracted[STUDENT_FIELDS[3]] = float(extracted[STUDENT_FIELDS[3]])
     except (ValueError, TypeError): raise ValueError("Failed to cast gpa to float")
     
