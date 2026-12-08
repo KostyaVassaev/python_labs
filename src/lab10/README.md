@@ -202,8 +202,12 @@ py -m src.lab10.bench
 
 ### Кейс 1: извлечение из пустого стека и пустой очереди (`IndexError`)
 
-![ERR_empty_stack_queue](../../images/lab10/ERR_empty_stack_queue.png)
+![ERR_empty_stack](../../images/lab10/ERR_empty_stack.png)
+
+![ERR_empty_queue](../../images/lab10/ERR_empty_queue.png)
 
 ### Кейс 2: выход индекса за границы при вставке в список (`IndexError`) и удаление несуществующего значения (`ValueError`)
 
-![ERR_linked_list](../../images/lab10/ERR_linked_list.png)
+![ERR_linked_list_1](../../images/lab10/ERR_linked_list_1.png)
+
+![ERR_linked_list_2](../../images/lab10/ERR_linked_list_2.png)
