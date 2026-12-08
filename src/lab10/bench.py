@@ -10,6 +10,7 @@ src_path = project_root / "src"
 sys.path.append(str(src_path))
 
 from lab10.linked_list import Node, ll_prepend
+from lab04.io_txt_csv import write_csv
 from lib.outputting import table_print
 
 def bench_queue(n: int) -> tuple[float, float]:
@@ -69,7 +70,7 @@ def main() -> None:
     table_print(rows, header=tuple(header))
 
     out_path = Path("data/lab10/bench.csv")
-    save_csv(out_path, header, rows)
+    write_csv(rows, out_path, header=header)
 
 if __name__ == "__main__":
     main()
