@@ -1,0 +1,5 @@
+операция,n,list (с),deque/ll (с),во сколько раз
+queue pop(0) vs popleft(),10000,0.003659,0.000442,8.3x
+queue pop(0) vs popleft(),100000,0.294807,0.003579,82.4x
+prepend insert(0) vs ll_prepend,10000,0.011406,0.002613,4.4x
+prepend insert(0) vs ll_prepend,100000,1.082044,0.021885,49.4x
