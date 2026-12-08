@@ -69,7 +69,7 @@ def main() -> None:
 
     table_print(rows, header=tuple(header))
 
-    out_path = Path("data/lab10/bench.csv")
+    out_path = project_root / "data" / "lab10" / "bench.csv"
     write_csv(rows, out_path, header=header)
 
 if __name__ == "__main__":
